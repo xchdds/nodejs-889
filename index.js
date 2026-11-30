@@ -17,8 +17,8 @@ const UUID = process.env.UUID || 'f4f3ff2d-6b6c-4f58-a45f-5a32dbf2fe0b'; // 使�
 const NEZHA_SERVER = process.env.NEZHA_SERVER || 'nazha.xccssaa.dpdns.org:443';        // 哪吒v1填写形式: nz.abc.com:8008  哪吒v0填写形式：nz.abc.com
 const NEZHA_PORT = process.env.NEZHA_PORT || '';            // 使用哪吒v1请留空，哪吒v0需填写
 const NEZHA_KEY = process.env.NEZHA_KEY || 'EsGSPZ2kMIui9yfuvmQuzS7YSuIf6yrh';              // 哪吒v1的NZ_CLIENT_SECRET或哪吒v0的agent密钥
-const ARGO_DOMAIN = process.env.ARGO_DOMAIN || 'saaaa.xccde.nyc.mn';          // 固定隧道域名,留空即启用临时隧道
-const ARGO_AUTH = process.env.ARGO_AUTH || 'eyJhIjoiYzNmMGVmOWE3NzVlMDQwZjNkMzlhMDY1MTczMGFmNGYiLCJ0IjoiYjNlOWY5ZDktMGY1Zi00NmVmLTlkNzQtMmFlZjVmMjQ2M2FlIiwicyI6Ik9ERTJOMkl4TVdJdFpqTTFaQzAwTVRRd0xUZzNaV010TXpZMVpHVmxOek13TTJNMyJ9';              // 固定隧道密钥json或token,留空即启用临时隧道,json获取地址：https://json.zone.id
+const ARGO_DOMAIN = process.env.ARGO_DOMAIN || 'xc789.xlkkcccc.de5.net;          // 固定隧道域名,留空即启用临时隧道
+const ARGO_AUTH = process.env.ARGO_AUTH || 'eyJhIjoiYzNmMGVmOWE3NzVlMDQwZjNkMzlhMDY1MTczMGFmNGYiLCJ0IjoiM2E5ODU5NGMtMDBlYi00NTZhLWEyNjYtM2E3NDkxZTM5ZWZkIiwicyI6Ikd2eXZ2Wjc2MFVIUUR0TERmRklHRGdlcTV2bE5aNk1PVDQxSjRnZjRuR3c9In0=;              // 固定隧道密钥json或token,留空即启用临时隧道,json获取地址：https://json.zone.id
 const ARGO_PORT = process.env.ARGO_PORT || 8001;            // 固定隧道端口,使用token需在cloudflare后台设置和这里一致
 const CFIP = process.env.CFIP || 'cdns.doon.eu.org';        // 节点优选域名或优选ip  
 const CFPORT = process.env.CFPORT || 443;                   // 节点优选域名或优选ip对应的端口
